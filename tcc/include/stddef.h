@@ -1,12 +1,20 @@
 #ifndef _STDDEF_H
 #define _STDDEF_H
 
-typedef __SIZE_TYPE__ size_t;
+/*typedef __SIZE_TYPE__ size_t;
 typedef __PTRDIFF_TYPE__ ssize_t;
 typedef __WCHAR_TYPE__ wchar_t;
 typedef __PTRDIFF_TYPE__ ptrdiff_t;
 typedef __PTRDIFF_TYPE__ intptr_t;
-typedef __SIZE_TYPE__ uintptr_t;
+typedef __SIZE_TYPE__ uintptr_t;*/
+
+typedef unsigned int size_t;
+typedef int ssize_t;
+typedef short wchar_t;
+typedef int ptrdiff_t;
+typedef int intptr_t;
+typedef unsigned int uintptr_t;
+
 
 #ifndef __int8_t_defined
 #define __int8_t_defined
